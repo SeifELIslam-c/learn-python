@@ -12,18 +12,29 @@ while choice != "0":
     if choice == "0":
         break
 
-    if choice in ["1", "2", "3", "4"]:
+    if choice == "1":
+        a = float(input())
+        b = float(input())
+        print(a + b)
+
+    elif choice == "2":
+        a = float(input())
+        b = float(input())
+        print(a - b)
+
+    elif choice == "3":
+        a = float(input())
+        b = float(input())
+        print(a * b)
+
+    elif choice == "4":
         a = float(input())
         b = float(input())
 
-        if choice == "1":
-            print(a + b)
-        elif choice == "2":
-            print(a - b)
-        elif choice == "3":
-            print(a * b)
-        elif choice == "4":
-            if b == 0:
-                print("Cannot divide by zero")
-            else:
-                print(a / b)
+        if b == 0:
+            print("Cannot divide by zero")
+        else:
+            print(a / b)
+
+    else:
+        print("Unknown option")
