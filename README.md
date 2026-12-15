@@ -21,3 +21,4 @@ python3 06-final-project/main.py
 | Input | Expected result |
 |---|---|
 | 1, 2, 3 | 5 |
+
