@@ -1,4 +1,6 @@
-while True:
+choice = ""
+
+while choice != "0":
     print("1. Add")
     print("2. Subtract")
     print("3. Multiply")
@@ -25,5 +27,3 @@ while True:
                 print("Cannot divide by zero")
             else:
                 print(a / b)
-    else:
-        print("Invalid option")
